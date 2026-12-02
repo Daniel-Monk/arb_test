@@ -1,3 +1,4 @@
+import 'package:arb_test/features/auth/auth_widgets.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -16,6 +17,10 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return const AuthScaffold(
+      title: 'Register an account',
+      subtitle: 'so you can finally submit some forms',
+      child: Placeholder(),
+    );
   }
 }

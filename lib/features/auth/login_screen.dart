@@ -1,3 +1,4 @@
+import 'package:arb_test/features/auth/auth_widgets.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -23,6 +24,10 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return const AuthScaffold(
+      title: 'Log In',
+      subtitle: 'and submit some forms',
+      child: Placeholder(),
+    );
   }
 }

@@ -1,3 +1,4 @@
+import 'package:arb_test/features/auth/auth_widgets.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -14,8 +15,11 @@ class _VerifyEmailScreenState extends ConsumerState<VerifyEmailScreen> {
     super.dispose();
   }
 
-  @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return const AuthScaffold(
+      title: 'Verify that email',
+      subtitle: 'then you can finally submit some forms',
+      child: Placeholder(),
+    );
   }
 }
