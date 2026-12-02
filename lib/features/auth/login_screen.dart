@@ -24,10 +24,15 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return const AuthScaffold(
+    return AuthScaffold(
       title: 'Log In',
       subtitle: 'and submit some forms',
-      child: Placeholder(),
+      child: Column(
+        children: [
+          EmailField(controller: _email),
+          PasswordField(controller: _password),
+        ],
+      ),
     );
   }
 }
