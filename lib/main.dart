@@ -1,20 +1,23 @@
+import 'package:arb_test/firebase_options.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-void main() {
-  runApp(const MainApp());
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+
+  runApp(const OfflineFormsApp());
 }
 
-class MainApp extends StatelessWidget {
-  const MainApp({super.key});
+class OfflineFormsApp extends ConsumerWidget {
+  const OfflineFormsApp({super.key});
 
   @override
-  Widget build(BuildContext context) {
-    return const MaterialApp(
-      home: Scaffold(
-        body: Center(
-          child: Text('Hello World!'),
-        ),
-      ),
+  Widget build(BuildContext context, WidgetRef ref) {
+    return MaterialApp.router(
+      title: 'Arb Forms',
+      debugShowCheckedModeBanner: false,
     );
   }
 }
